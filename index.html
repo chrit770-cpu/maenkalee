@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WEB AHAU</title>
+
+    <style>
+
+        /* BACKGROUND WEBSITE */
+        body {
+            margin: 0;
+            min-height: 100vh;
+
+            background-image: url("background.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            font-family: Arial, sans-serif;
+            color: white;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+
+        /* LAPISAN GELAP DI ATAS BACKGROUND */
+        body::before {
+            content: "";
+            position: fixed;
+
+            top: 0;
+            left: 0;
+
+            width: 100%;
+            height: 100%;
+
+            background: rgba(0, 0, 0, 0.45);
+
+            z-index: -1;
+        }
+
+
+        /* KOTAK UTAMA */
+        .box {
+            width: 70%;
+            max-width: 900px;
+
+            padding: 60px 40px;
+
+            text-align: center;
+
+            background: rgba(0, 0, 0, 0.65);
+
+            border: 1px solid #00aaff;
+
+            border-radius: 25px;
+
+            box-shadow:
+                0 0 20px rgba(0, 170, 255, 0.4),
+                0 0 50px rgba(0, 170, 255, 0.15);
+
+            backdrop-filter: blur(5px);
+        }
+
+
+        /* JUDUL */
+        h1 {
+            margin: 0;
+
+            font-size: 55px;
+            letter-spacing: 4px;
+
+            text-shadow:
+                0 0 10px white,
+                0 0 25px #00aaff;
+        }
+
+
+        /* GARIS */
+        .garis {
+            width: 180px;
+            height: 3px;
+
+            background: #00aaff;
+
+            margin: 25px auto;
+
+            box-shadow: 0 0 15px #00aaff;
+        }
+
+
+        /* TEKS */
+        p {
+            font-size: 20px;
+
+            margin-bottom: 35px;
+        }
+
+
+        /* TOMBOL */
+        .mulai {
+            display: inline-block;
+
+            padding: 18px 70px;
+
+            font-size: 24px;
+            font-weight: bold;
+
+            color: BLUE;
+
+            background: rgba(0, 20, 50, 0.8);
+
+            border: 2px solid #00aaff;
+
+            border-radius: 10px;
+
+            text-decoration: none;
+
+            box-shadow:
+                0 0 10px #00aaff,
+                0 0 25px rgba(0, 170, 255, 0.5);
+
+            transition: 0.3s;
+        }
+
+
+        /* EFEK SAAT MOUSE DIARAHKAN */
+        .mulai:hover {
+            background: #00aaff;
+
+            color: RED;
+
+            transform: scale(1.08);
+
+            box-shadow:
+                0 0 20px #00aaff,
+                0 0 50px #00aaff;
+        }
+
+
+        /* TAMPILAN HP */
+        @media (max-width: 600px) {
+
+            .box {
+                width: 80%;
+                padding: 40px 20px;
+            }
+
+            h1 {
+                font-size: 35px;
+            }
+
+            p {
+                font-size: 16px;
+            }
+
+            .mulai {
+                padding: 15px 45px;
+                font-size: 20px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+    <div class="box">
+
+        <h1>SELAMAT DATANG DI WEBSITE AHAU 
+
+        <div class="garis"></div>
+
+        <p>INI ADA KATA KATA UNTUK MU WEN.</p>
+        
+      <a href="home.html" class="button">[ KLIK DI SINI WEN ]</a>
+      <div class="garis"></div>
+
+    </div>
+
+</body>
+
+</html>
